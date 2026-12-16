@@ -1,0 +1,13 @@
+aws_region        = "ap-south-1"
+project_name      = "ecs-fargate-cicd"
+github_repository = "amitnaidu6103/aws-ecs-fargate-cicd-pipeline"
+
+# GitHub numeric IDs used in the OIDC trust policy
+github_owner_id = "139610601"
+github_repo_id  = "1499286864"
+
+# Create the GitHub OIDC provider if it does not already exist
+# create_github_oidc_provider = true
+
+# Optional CloudWatch alarm email
+# alert_email = "your-email@example.com"

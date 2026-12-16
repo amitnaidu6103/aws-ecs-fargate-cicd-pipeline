@@ -1,0 +1,5 @@
+bucket       = "YOUR-UNIQUE-STATE-BUCKET"
+key          = "ecs-fargate-cicd/prod/terraform.tfstate"
+region       = "ap-south-1"
+encrypt      = true
+use_lockfile = true
