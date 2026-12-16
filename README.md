@@ -150,52 +150,72 @@ flowchart TB
 
 ## Repository Structure
 
-```text
+
 aws-ecs-fargate-cicd-pipeline/
-â”‚
-â”œâ”€â”€ .github/
-â”‚   â”œâ”€â”€ workflows/
-â”‚   â”‚   â”œâ”€â”€ ci.yml
-â”‚   â”‚   â””â”€â”€ deploy.yml
-â”‚   â””â”€â”€ dependabot.yml
-â”‚
-â”œâ”€â”€ app/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ app.js
-â”‚   â”‚   â””â”€â”€ server.js
-â”‚   â”œâ”€â”€ test/
-â”‚   â”‚   â””â”€â”€ app.test.js
-â”‚   â””â”€â”€ package.json
-â”‚
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ images/
-â”‚   â””â”€â”€ ECS-Fargate-CICD-Project-Evidence.pdf
-â”‚
-â”œâ”€â”€ infra/
-â”‚   â”œâ”€â”€ bootstrap/
-â”‚   â”‚   â””â”€â”€ main.tf
-â”‚   â”œâ”€â”€ alb.tf
-â”‚   â”œâ”€â”€ ecr.tf
-â”‚   â”œâ”€â”€ ecs.tf
-â”‚   â”œâ”€â”€ github_oidc.tf
-â”‚   â”œâ”€â”€ locals.tf
-â”‚   â”œâ”€â”€ monitoring.tf
-â”‚   â”œâ”€â”€ network.tf
-â”‚   â”œâ”€â”€ outputs.tf
-â”‚   â”œâ”€â”€ variables.tf
-â”‚   â”œâ”€â”€ versions.tf
-â”‚   â”œâ”€â”€ backend.hcl.example
-â”‚   â””â”€â”€ terraform.tfvars.example
-â”‚
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ first-push.sh
-â”‚   â””â”€â”€ set-github-config.sh
-â”‚
-â”œâ”€â”€ Dockerfile
-â”œâ”€â”€ Makefile
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
-```
+|
+|-- .github/
+|   |-- dependabot.yml
+|   `-- workflows/
+|       |-- ci.yml
+|       `-- deploy.yml
+|
+|-- app/
+|   |-- src/
+|   |   |-- app.js
+|   |   `-- server.js
+|   |-- test/
+|   |   `-- app.test.js
+|   `-- package.json
+|
+|-- docs/
+|   |-- ECS-Fargate-CICD-Project-Evidence.pdf
+|   `-- images/
+|       |-- 01-pipeline-success.png
+|       |-- 02-alb-targets-healthy.png
+|       |-- 03-ecs-tasks-running.png
+|       |-- 04-live-app.png
+|       |-- 05-terraform-apply.png
+|       |-- 06-ecs-deployment.png
+|       |-- 07-ecr-images.png
+|       |-- 08-task-definition-image.png
+|       |-- 09-oidc-debug.png
+|       |-- 10-immutable-tag.png
+|       |-- 11-rollout-race.png
+|       |-- 12-deploy-job-steps.png
+|       |-- architecture.png
+|       |-- architecture-portfolio.png
+|       `-- architecture-portfolio.svg
+|
+|-- infra/
+|   |-- bootstrap/
+|   |   |-- .terraform.lock.hcl
+|   |   `-- main.tf
+|   |-- .terraform.lock.hcl
+|   |-- alb.tf
+|   |-- backend.hcl.example
+|   |-- ecr.tf
+|   |-- ecs.tf
+|   |-- github_oidc.tf
+|   |-- locals.tf
+|   |-- monitoring.tf
+|   |-- network.tf
+|   |-- outputs.tf
+|   |-- terraform.tfvars.example
+|   |-- variables.tf
+|   `-- versions.tf
+|
+|-- scripts/
+|   |-- first-push.sh
+|   `-- set-github-config.sh
+|
+|-- .dockerignore
+|-- .gitattributes
+|-- .gitignore
+|-- Dockerfile
+|-- LICENSE
+|-- Makefile
+`-- README.md
+
 
 ## Local Setup and Testing
 
