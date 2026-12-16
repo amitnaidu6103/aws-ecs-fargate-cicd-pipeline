@@ -26,7 +26,7 @@ The pipeline is designed to:
 - Verify deployments and use ECS automatic rollback.
 - Monitor application infrastructure using CloudWatch and SNS.
 
-**Current deployment status:** Application tests, Docker build and Terraform validation have been completed locally. AWS deployment and GitHub Actions execution for this repository are still pending.
+**Current deployment status:** Local application tests, Docker verification, Terraform validation and the first GitHub Actions CI run have passed. AWS infrastructure deployment and live ECS verification are pending.
 
 ## Architecture
 
@@ -426,7 +426,7 @@ ECS Service Auto Scaling uses average CPU utilization with a target of 60%, scal
 | Main Terraform validation | Passed |
 | Bootstrap Terraform validation | Passed |
 | AWS infrastructure deployment | Pending |
-| GitHub Actions execution in this repository | Pending |
+| GitHub Actions CI | Passed (first push) |
 | Live ECS application verification | Pending |
 
 **Evidence attribution:** The existing PDF and screenshots under `docs/` were included in the upstream project. They are retained as attributed reference material and are not presented as evidence of an AWS deployment performed by me. My own AWS deployment evidence will be added after an independent deployment.
