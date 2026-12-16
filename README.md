@@ -151,6 +151,7 @@ flowchart TB
 ## Repository Structure
 
 
+```text
 aws-ecs-fargate-cicd-pipeline/
 |
 |-- .github/
@@ -215,6 +216,7 @@ aws-ecs-fargate-cicd-pipeline/
 |-- LICENSE
 |-- Makefile
 `-- README.md
+```
 
 
 ## Local Setup and Testing
